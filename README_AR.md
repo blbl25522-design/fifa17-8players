@@ -32,6 +32,7 @@
 - Windows 10 أو 11، 64-bit.
 
 ## التثبيت
+0. نزّل `F17_8_v8.7.1.zip` من [Releases](https://github.com/blbl25522-design/fifa17-8players/releases/latest) وفك الضغط عنه في أي مكان.
 1. أغلق FIFA 17.
 2. اضغط ضغطتين على `INSTALL.bat`، واسحب مجلد اللعبة (الذي فيه `FIFA17.exe`) إلى النافذة، ثم اضغط Enter.
 3. **وصّل كل الأيادي قبل تشغيل اللعبة.**

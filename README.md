@@ -36,6 +36,7 @@ Everything happens in memory, through a proxy `xinput1_4.dll` next to the game.
 - Windows 10 or 11, 64-bit.
 
 ## Install
+0. Download `F17_8_v8.7.1.zip` from [Releases](https://github.com/blbl25522-design/fifa17-8players/releases/latest) and unzip it anywhere.
 1. Close FIFA 17.
 2. Double-click `INSTALL.bat` and drag your FIFA 17 folder (the one with `FIFA17.exe`) into the window,
    then press Enter.
