@@ -12,15 +12,12 @@ pitch and its own HOME / AWAY choice. 4v4, 5v3, 7v1, all on the couch.
 ## Features
 - 8 independent players in a match, each with their own player indicator.
 - A Side Select panel for 8 (P1–P8, HOME left / AWAY right).
-- Fixed colours: the indicator colour on the pitch matches the colour on the panel.
-- Restart Match works, and the game doesn't drop the 8th player at kick-off.
 
-Offline / local multiplayer only. It doesn't touch online modes, EA servers, DRM or the game files on disk.
-Everything happens in memory, through a proxy `xinput1_4.dll` next to the game.
+It doesn't change any game files: everything happens in memory, through a proxy `xinput1_4.dll` next to
+the game.
 
 ## Game version
-- Made for the **latest official PC update of FIFA 17**: build 2017-06-09, changelist 3175939. Update
-  your game to the latest version through Origin / EA app.
+- Made for the **latest official PC update of FIFA 17**: build 2017-06-09, changelist 3175939.
 - If the game code is not the one it was made for (an older update, or another build), the mod
   doesn't patch anything. The log then says "game code not recognised", and the game runs with the
   normal 4 controllers.
@@ -28,7 +25,7 @@ Everything happens in memory, through a proxy `xinput1_4.dll` next to the game.
   review found no overlap with what this mod patches, but they were not tested together.
 
 ## Requirements
-- **Your own copy of FIFA 17 for PC** (Origin / EA app), on the latest update (see above).
+- **FIFA 17 PC, latest official update** (build 2017-06-09, changelist 3175939).
 - Xbox controllers (Xbox One / Series / 360, wired or wireless). They are read through
   Windows.Gaming.Input.
   - Other pads work if a remapper presents them as **Xbox** controllers.
@@ -87,7 +84,7 @@ when you report it.
 ## A request to other modders
 Modern FIFA / EA SPORTS FC games still cap local play at 4 controllers. If you can make a newer FIFA or
 FC support more than 4 local players, that would be amazing, and couch football deserves it. This source
-is MIT, so take whatever helps. Offline only, please, and without touching anti-cheat or DRM.
+is MIT, so take whatever helps.
 
 ## Credits and disclosure
 - Built by the uploader together with **Claude (Anthropic, Claude Opus 5.5) in Claude Code**. The AI did
